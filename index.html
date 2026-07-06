@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>1stproject</title>
+    <meta name = "viewport" content = "width=device-width.initial-scale=1.0">
+    <style>
+      body{
+        background-color : beige;
+        text-align: center ;
+        font-family: courier new ;
+      }
+      h1{
+        color: peru;
+        font-size: 55px ;
+        font-weight: bold ;
+      }
+      p{
+        color : sienna;
+        font-weight : bold ;
+        font-size : 20px
+      }
+      button{
+       background-color : peru;
+        color : white ;
+      padding : 5px 13px ;
+        font-size : 14px ;
+        border-radius: 8px ;
+        border-color: chocolate ;
+      }
+      .edit{
+        padding : 5px 13px ;
+        border-radius : 8px ;
+        font-size : 14px ;
+        border-color : chocolate ;
+        color : sienna ;
+      }
+      .edit::placeholder{
+        color : chocolate  !important;
+        font-size :15px ;
+        opacity: 0.7 ;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>age calculator</h1>
+    <p>enter your birth year to calculate your current age </p>
+    <input type="number"id="birthYear"class="edit"placeholder="Enter your birth year">
+    <button onclick="ageCalculation()">calculate</button>
+    <p id="ageParagraph">your age is<span id="result">....</span></p>
+    <script src="Script.js"></script>
+  </body>
+</html>
